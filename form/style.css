@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(162, 242, 162);
+}
+.container{
+    background-color: white;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 5%;
+    box-shadow: 5px 5px 5px gray;
+    
+}
+.container h1, h3{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 10px;
+    font-weight: 400;
+}
+input{
+    margin-bottom: 15px;
+    width: 400px;
+    height: 25px;
+    outline: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+textarea{
+    resize: none;
+    width: 100%;
+    height: 150px;
+}
+button{
+    color: white;
+    background-color: green;
+    width: 100%;
+    height: 30px;
+}
+input:focus{
+    border: 1px solid red;
+}
+button:hover{
+    background-color: green;
+    transform: scale(1);
+}
